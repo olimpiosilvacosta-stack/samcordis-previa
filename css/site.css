@@ -40,7 +40,10 @@ main:focus{outline:none}
 .pend{border-bottom:1px dashed #f2b400}
 
 /* faixa de emergência */
-.em{background:var(--red);color:#fff;font-size:15.5px}
+.em{background:var(--pet);color:#fff;font-size:15.5px}
+.em b::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff6363;box-shadow:0 0 0 3px rgba(255,99,99,.25);margin:0 9px 0 2px;vertical-align:1px}
+.em a:focus-visible{outline-color:#fff}
+.em .onde{color:#dceaef}
 .em .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
 .em a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;white-space:nowrap}
 .em .onde{display:none}
@@ -80,8 +83,9 @@ button.pill{cursor:pointer;font:500 16px/1.2 var(--ft)}
 /* abertura: foto arredondada com pílulas */
 .hero{padding:0 12px}
 .hero .ph{position:relative;max-width:1392px;margin:0 auto;display:flex;flex-direction:column}
-.hero .ph img{order:1;width:100%;height:300px;object-fit:cover;object-position:center 45%;border-radius:var(--r)}
-.hero .ph::after{content:"";position:absolute;left:0;right:0;top:0;height:300px;border-radius:var(--r);background:linear-gradient(180deg,rgba(8,28,40,0) 35%,rgba(8,28,40,.6) 100%);pointer-events:none}
+.hero .ph img{order:1;width:100%;height:300px;object-fit:cover;object-position:center 45%;border-radius:var(--r);filter:saturate(.6) hue-rotate(-10deg) brightness(.96)}
+.hero .ph::after{content:"";position:absolute;left:0;right:0;top:0;height:300px;border-radius:var(--r);background:linear-gradient(180deg,rgba(11,74,104,.12) 0%,rgba(11,74,104,.2) 35%,rgba(8,52,74,.82) 100%);pointer-events:none}
+.marca-h{display:none}
 .hero .acts{order:2;position:relative;z-index:1;margin-top:-126px;padding:0 14px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:126px}
 .hero .acts .pill{min-height:48px}
 @media(min-width:600px) and (max-width:899px){.hero .ph img,.hero .ph::after{height:400px}.hero .acts{margin-top:-130px}}
@@ -90,9 +94,10 @@ button.pill{cursor:pointer;font:500 16px/1.2 var(--ft)}
 .hero p{font-size:18px;color:var(--mut);max-width:56ch;margin:0}
 @media(min-width:900px){
  .hero{padding:0 24px}
- .hero .ph{display:block;border-radius:var(--r);overflow:hidden;min-height:600px;background:#2b3a42}
+ .hero .ph{display:block;border-radius:var(--r);overflow:hidden;min-height:600px;background:var(--pet)}
+ .marca-h{display:block;position:absolute;z-index:1;width:560px;height:560px;left:-150px;bottom:-190px;fill:#fff;opacity:.07;pointer-events:none}
  .hero .ph img{position:absolute;inset:0;height:100%;border-radius:0}
- .hero .ph::after{inset:0;height:auto;border-radius:0;background:linear-gradient(90deg,rgba(8,28,40,.86) 0%,rgba(8,28,40,.7) 42%,rgba(8,28,40,.15) 72%,rgba(8,28,40,0) 100%)}
+ .hero .ph::after{inset:0;height:auto;border-radius:0;background:linear-gradient(90deg,rgba(8,52,74,.95) 0%,rgba(11,74,104,.86) 38%,rgba(11,74,104,.35) 66%,rgba(11,74,104,.12) 100%)}
  .hero .tx{position:absolute;z-index:1;left:max(48px,calc((100% - 1152px)/2));bottom:120px;padding:0;max-width:640px;color:#fff}
  .hero h1{color:#fff}
  .hero p{color:#eef5f7}
