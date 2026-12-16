@@ -138,7 +138,7 @@ main>section.faixa,main>section.duvida{border-top:0}
 }
 
 /* rodapé */
-footer{position:relative;overflow:hidden;background:var(--color-action-primary-hover);color:var(--color-text-inverse);padding:var(--space-64) 0 var(--space-32);font-size:15.5px}
+footer{position:relative;overflow:hidden;background:var(--color-footer);color:var(--color-text-inverse);padding:var(--space-64) 0 var(--space-32);font-size:15.5px}
 footer .marca-d{position:absolute;right:-90px;bottom:-140px;width:460px;height:460px;color:var(--color-text-inverse);opacity:.05;pointer-events:none}
 .fg{position:relative;display:grid;grid-template-columns:1.35fr 1fr 1.15fr 1.25fr .95fr;gap:var(--space-48) var(--space-32)}
 .f-id img{height:50px;width:auto}
