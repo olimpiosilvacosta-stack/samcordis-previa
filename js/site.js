@@ -9,7 +9,7 @@ if(lista){
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
  const limitado=lista.dataset.limite==='auto';let todos=!limitado;
  const draw=()=>{const bruto=q.value.trim(),t=norm(bruto);let n=0;
-  const lim=(t||todos)?Infinity:(innerWidth<1000?12:18);
+  const lim=(t||todos)?Infinity:(innerWidth>=1180?18:innerWidth>=720?16:12);
   itens.forEach(li=>{const ok=!t||norm(li.dataset.n).includes(t);li.hidden=!ok;if(ok){li.classList.toggle('oculto',n>=lim);n++;}});
   nada.style.display=n?'none':'block';
   if(limpar)limpar.hidden=!bruto;
