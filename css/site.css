@@ -137,7 +137,7 @@ footer{position:relative;overflow:hidden;background:var(--color-footer);color:va
 .f-id p{color:var(--color-text-inverse-secondary);margin-top:var(--space-16);max-width:32ch;font-size:15px}
 footer h2{font-size:15px;font-weight:650;letter-spacing:0;color:var(--color-text-inverse);margin-bottom:var(--space-16)}
 footer ul{list-style:none;padding:0;margin:0}
-footer li{margin-bottom:10px;line-height:1.45}
+footer li{margin-bottom:14px;line-height:1.35}
 footer a{color:var(--color-text-inverse);text-decoration:none}
 footer a:hover{color:var(--color-text-inverse);text-decoration:underline}
 footer a:focus-visible{outline-color:var(--color-text-inverse)}
@@ -187,7 +187,7 @@ footer .pend{border-bottom-color:var(--color-pending-inverse)}
 .abre-ft img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:center 40%;border-radius:var(--radius-lg)}
 .abre-ft figcaption,.inst-ft figcaption{font-size:14.5px;color:var(--color-text-secondary);margin-top:12px}
 /* como podemos ajudar: grade 3 × 2 separada por filetes */
-main>section.atalhos{padding:var(--space-64) 0;border-top:1px solid var(--color-border-default)}
+main>section.atalhos{padding:0 0 var(--space-64);border-top:0}
 .atalhos h2{font-size:clamp(1.5rem,1.25rem + 1vw,2rem);margin-bottom:var(--space-24)}
 .atalhos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--color-border-default)}
 .atalhos li{border-bottom:1px solid var(--color-border-default)}
@@ -202,8 +202,8 @@ main>section.atalhos{padding:var(--space-64) 0;border-top:1px solid var(--color-
 /* emergência: painel branco sobre fundo neutro, filete vermelho */
 .emerg{background:var(--color-background-section)}
 main>section.emerg{border-top:0}
-.em-painel{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--color-border-default);border-bottom:1px solid var(--color-border-default)}
-.em-a,.em-b{padding:var(--space-48) var(--space-48) var(--space-48) 0}
+.em-painel{display:grid;grid-template-columns:1fr 1fr}
+.em-a,.em-b{padding:0 var(--space-48) 0 0}
 .em-b{border-left:1px solid var(--color-border-default);padding-left:var(--space-48)}
 .em-a .acts{margin-top:var(--space-24)}
 .em-b h3{margin-bottom:var(--space-16)}
@@ -230,7 +230,7 @@ main>section.emerg{border-top:0}
 .mosaico figcaption{display:flex;flex-direction:column;margin-top:12px;font-size:15px;color:var(--color-text-secondary);line-height:1.45}
 .mosaico figcaption b{font-size:16.5px;color:var(--color-text-primary)}
 /* especialidades, procedimentos e exames */
-.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-48)}
+.sv{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-64)}
 .sv-col h3{display:flex;align-items:center;gap:12px;padding-bottom:var(--space-16);border-bottom:2px solid var(--color-text-primary)}
 .sv-col h3 .l{color:var(--color-brand)}
 .sv-col ul{list-style:none;padding:0;margin:0}
@@ -318,12 +318,10 @@ main>section.contato{background:var(--color-action-primary);color:var(--color-te
 .contato+*{border-top:0}
 @media(max-width:1179px){
  .abre-g,.inst-g{gap:var(--space-48)}
- .sv{grid-template-columns:1fr 1fr}
- .sv-col:last-child{grid-column:1/-1}
- .sv-col:last-child ul{columns:2;column-gap:var(--space-48)}
- .sv-col:last-child li{break-inside:avoid}
+ .sv{gap:var(--space-48)}
  #lista{grid-template-columns:repeat(4,1fr)}
- .em-a,.em-b{padding:var(--space-48) var(--space-48) var(--space-48) 0}
+ .em-a,.em-b{padding:0 var(--space-40) 0 0}
+ .em-b{padding-left:var(--space-40)}
  .marc-b{padding-left:var(--space-48)}
 }
 @media(max-width:899px){
@@ -336,7 +334,8 @@ main>section.contato{background:var(--color-action-primary);color:var(--color-te
  .atalhos li:nth-child(even){border-left:1px solid var(--color-border-default)}
  .atalhos li:nth-child(odd) a{padding-left:0}
  .atalhos li:nth-child(even) a{padding-left:var(--space-24)}
- .em-b{border-left:1px solid var(--color-border-default);padding-left:var(--space-48)}
+ .em-a{padding:0 0 var(--space-40)}
+ .em-b{border-left:0;padding:var(--space-40) 0 0}
  .mosaico{grid-template-columns:1fr 1fr}
  .mosaico .m-a{grid-column:1/-1;grid-row:auto}
  .mosaico .m-a img{aspect-ratio:16/9}
@@ -355,12 +354,13 @@ main>section.contato{background:var(--color-action-primary);color:var(--color-te
 
  
  .abre-ft figcaption{font-size:14px}
- main>section.atalhos{padding:var(--space-48) 0}
+ main>section.atalhos{padding:0 0 var(--space-48)}
  .atalhos ul{grid-template-columns:1fr}
  .atalhos li:nth-child(even){border-left:0}
  .atalhos li:nth-child(even) a,.atalhos li:nth-child(odd) a{padding:var(--space-16) 0;min-height:76px}
  .atalhos li a:hover{box-shadow:none}
- .em-a,.em-b{padding:var(--space-48) var(--space-48) var(--space-48) 0}
+ .em-a{padding:0 0 var(--space-32)}
+ .em-b{padding:var(--space-32) 0 0}
  .em-a .acts .btn{width:100%}
  .chegada>div,.horas-l>div{grid-template-columns:1fr;gap:2px}
  .mosaico{grid-template-columns:1fr;gap:var(--space-24)}
@@ -368,7 +368,6 @@ main>section.contato{background:var(--color-action-primary);color:var(--color-te
  .mosaico figure:not(.m-a) img{aspect-ratio:4/3}
  .mosaico figure:not(.m-a) figcaption{margin-top:0}
  .sv{grid-template-columns:1fr;gap:var(--space-32)}
- .sv-col:last-child ul{columns:1}
  #lista{grid-template-columns:repeat(2,1fr)}
  #lista li{min-height:112px}
  .horas{padding:var(--space-24) var(--space-16)}
@@ -412,8 +411,7 @@ section>.w>h2:only-child{margin-bottom:0}
 .cart h2{font-size:clamp(1.5rem,1.2rem + 1vw,2rem);margin-bottom:var(--space-16)}
 
 .lista-simples{margin:var(--space-16) 0 0;padding:0;list-style:none}
-.lista-simples li{position:relative;padding:12px 0 12px 22px;border-bottom:1px solid var(--color-border-default);color:var(--color-text-primary)}
-.lista-simples li::before{content:"";position:absolute;left:2px;top:22px;width:8px;height:2px;background:var(--color-brand)}
+.lista-simples li{padding:12px 0;border-bottom:1px solid var(--color-border-default);color:var(--color-text-primary)}
 /* passos numerados */
 .passos{list-style:none;counter-reset:p;padding:0;margin:var(--space-32) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--color-border-default)}
 .passos.quatro{grid-template-columns:repeat(4,1fr)}
@@ -567,7 +565,7 @@ thead th{font-size:14px;font-weight:650;color:var(--color-text-secondary);border
 .bloco-lado h2{font-size:1.25rem;margin:0 0 8px}
 .bloco-lado p{font-size:15.5px;color:var(--color-text-secondary)}
 .bloco-lado .acts{margin-top:var(--space-16)}
-.montar{max-width:none;grid-template-columns:1fr;background:var(--color-surface);border:1px solid var(--color-border-default);border-radius:var(--radius-lg);padding:var(--space-32);margin-top:var(--space-24)}
+.montar{max-width:48rem;grid-template-columns:1fr;margin-top:var(--space-32)}
 .previa{background:var(--color-background-section);border-radius:var(--radius-md);padding:var(--space-16) var(--space-24)}
 .previa span{display:block;font-size:14px;font-weight:650;color:var(--color-text-secondary);margin-bottom:4px}
 .previa p{font-size:16px;white-space:pre-line}
@@ -618,7 +616,6 @@ thead th{font-size:14px;font-weight:650;color:var(--color-text-secondary);border
  .art-corpo{font-size:17px}
  .art-corpo .chegada>div,.art-corpo .chegada.larga>div{grid-template-columns:1fr}
  .aqui{padding:var(--space-24)}
- .montar{padding:var(--space-24) var(--space-16)}
  .bloco-lado{padding-top:var(--space-24);border-top:1px solid var(--color-border-default)}
  .item:target{margin:0 calc(-1*var(--space-16));padding-left:var(--space-16);padding-right:var(--space-16)}
  .topo .acts .pill,.topo .acts .btn{width:100%}
@@ -631,7 +628,7 @@ thead th{font-size:14px;font-weight:650;color:var(--color-text-secondary);border
 .trilha a{min-height:44px}
 .art-lado li a{min-height:44px}
 footer li{margin-bottom:0}
-footer ul:not(.f-cont):not(.f-uni) a{display:inline-flex;align-items:center;min-height:44px}
+footer ul:not(.f-cont):not(.f-uni) a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0}
 .f-cont li{margin-bottom:6px}
 .f-cont a{display:inline-flex;align-items:center;min-height:44px;margin-top:-10px;margin-bottom:-8px}
 .f-cont li span{margin-top:6px}
