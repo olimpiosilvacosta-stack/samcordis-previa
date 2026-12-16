@@ -21,6 +21,28 @@ if(lista){
  q.addEventListener('input',draw);draw();
 }
 
+/* Busca única de serviços: nome, nome popular e texto curto, sem acento. Nada sai da página. */
+const qs=$('#qs');
+if(qs){
+ const dadosS=JSON.parse($('#qs-dados').textContent),res=$('#qs-res'),cont=$('#qs-cont'),nadaS=$('#qs-nada'),limparS=$('#qs-limpar');
+ const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const pontos=(d,t)=>{const n=nz(d.n),sin=d.s.map(nz);
+  if(n===t||sin.includes(t))return 4;
+  if(n.startsWith(t)||sin.some(x=>x.startsWith(t)))return 3;
+  if(n.includes(t)||sin.some(x=>x.includes(t)))return 2;
+  return t.length>3&&nz(d.t).includes(t)?1:0;};
+ const drawS=()=>{const bruto=qs.value,t=nz(bruto);limparS.hidden=!bruto.trim();
+  if(t.length<2){res.hidden=true;nadaS.hidden=true;cont.textContent='';return;}
+  const achados=dadosS.map(d=>[pontos(d,t),d]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]).slice(0,8).map(x=>x[1]);
+  res.innerHTML=achados.map(d=>'<li><a href="'+d.u+'"><span class="qs-c">'+d.c+'</span><b>'+esc(d.n)+'</b><span class="qs-o'+(d.ok?'':' pend')+'">'+esc(d.o)+'</span></a></li>').join('');
+  res.hidden=!achados.length;nadaS.hidden=!!achados.length;
+  cont.textContent=achados.length?(achados.length+(achados.length>1?' resultados':' resultado')):'Nenhum resultado';};
+ qs.addEventListener('input',drawS);
+ limparS.addEventListener('click',()=>{qs.value='';drawS();qs.focus();});
+ qs.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=res.querySelector('a');if(a&&!res.hidden){e.preventDefault();a.click();}}});
+}
+
 /* Celular: a barra de baixo sai enquanto um campo está em foco, para o teclado aberto não cobrir o campo. */
 document.addEventListener('focusin',e=>{if(e.target.matches('input,select,textarea'))document.body.classList.add('digitando');});
 document.addEventListener('focusout',e=>{if(e.target.matches('input,select,textarea'))document.body.classList.remove('digitando');});
@@ -49,12 +71,6 @@ $$('[data-horario]').forEach(el=>{const H=HORARIOS[el.dataset.horario];if(!H)ret
  if(f(dia)&&min>=420&&min<f(dia))el.textContent=H.aberto(f(dia)/60);
  else{let k=1;while(!f((dia+k)%7))k++;el.textContent=H.fechado((f(dia)&&min<420)?'hoje':(k===1?'amanhã':nome[(dia+k)%7]));el.classList.add('fechado');}
  el.hidden=false;});
-
-/* Botão fixo do WhatsApp (computador): some onde já há o mesmo botão e no rodapé. */
-const fx=$('.fixo');
-if(fx){const vis=new Set();
- const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));fx.classList.toggle('fora',vis.size>0);},{threshold:0});
- [...$$('[data-sem-fixo]'),$('footer')].forEach(x=>x&&io.observe(x));}
 
 /* Cabeçalho: linha ao rolar; no celular some ao descer e volta ao subir. */
 const top=$('#top');top.addEventListener('focusin',()=>top.classList.remove('some'));let ult=scrollY;

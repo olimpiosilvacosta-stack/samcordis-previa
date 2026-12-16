@@ -33,7 +33,7 @@
 --radius-sm:8px;--radius-md:10px;--radius-lg:12px;
 --container:1240px;--gutter:24px;
 --space-4:4px;--space-8:8px;--space-12:12px;--space-16:16px;--space-24:24px;--space-32:32px;--space-40:40px;--space-48:48px;--space-64:64px;--space-80:80px;--space-96:96px;
---section-space:var(--space-96);
+--section-space:var(--space-80);
 --shadow-raised:0 1px 2px rgba(24,53,65,.05),0 8px 24px rgba(24,53,65,.07);--shadow-header:0 6px 20px rgba(24,53,65,.07);
 --duration:160ms}
 *,*::before,*::after{box-sizing:border-box;min-width:0}
@@ -160,13 +160,12 @@ footer .pend{border-bottom-color:var(--color-pending-inverse)}
 @media(max-width:719px){.fg{grid-template-columns:1fr 1fr;gap:var(--space-32) var(--space-24)}.fg>div:nth-child(3),.fg>div:nth-child(4){grid-column:1/-1}.fg>div:nth-child(2){order:5}.fg>div:nth-child(5){order:6}footer{padding-bottom:calc(var(--space-32) + 8px)}}
 
 /* WhatsApp fixo (computador) e barra de baixo (celular) */
-.fixo{position:fixed;right:24px;bottom:24px;z-index:40;box-shadow:var(--shadow-raised);transition:opacity .2s,transform .2s}
-.fixo.fora{opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
 .bar{display:none}
 @media(max-width:719px){
- .fixo{display:none}
- .bar{display:grid;grid-template-columns:1.15fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--color-surface);border-top:1px solid var(--color-border-default);padding-bottom:env(safe-area-inset-bottom)}
+ .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--color-surface);border-top:1px solid var(--color-border-default);padding-bottom:env(safe-area-inset-bottom)}
  .bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;color:var(--color-text-primary);font:600 15px var(--font-sans);text-decoration:none;border-left:1px solid var(--color-border-default)}
+ .bar-g{display:grid;grid-template-columns:repeat(3,1fr)}
+ .bar-g.n2{grid-template-columns:1fr 1fr}
  .bar a:first-child{border-left:0}
  .bar a.r{background:var(--color-emergency);color:var(--color-text-inverse)}
  .bar a.g .i{color:var(--color-feedback-success)}
@@ -737,4 +736,33 @@ body.digitando .bar{display:none}
 }
 @media(max-width:719px){
  .btn,.pill{white-space:normal;line-height:1.25;padding-top:10px;padding-bottom:10px}
+}
+/* aviso de canal: diz antes de qualquer coisa que o site novo ainda não envia */
+.aviso-canal{padding:var(--space-24);border-left:4px solid var(--color-feedback-warning);background:var(--color-feedback-warning-soft);border-radius:0 var(--radius-md) var(--radius-md) 0}
+.aviso-canal h2{font-size:1.25rem;color:var(--color-feedback-warning-text)}
+.aviso-canal p{margin-top:8px;color:var(--color-text-primary)}
+.canais{margin-top:var(--space-24)}
+/* busca única de serviços */
+.busca-s{margin-bottom:var(--space-48);max-width:720px}
+.busca-s .busca-c{width:100%}
+.qs-res{list-style:none;margin:var(--space-8) 0 0;padding:0;border-top:1px solid var(--color-border-default)}
+.qs-res a{display:grid;grid-template-columns:120px 1fr;column-gap:var(--space-16);padding:12px 0;border-bottom:1px solid var(--color-border-default);color:var(--color-text-primary);text-decoration:none}
+.qs-res a:hover b{color:var(--color-action-primary);text-decoration:underline;text-underline-offset:3px}
+.qs-c{grid-row:span 2;font-size:14px;font-weight:600;color:var(--color-brand-text);padding-top:2px}
+.qs-res b{font-weight:620}
+.qs-o{font-size:15px;color:var(--color-text-secondary)}
+.qs-o.pend{justify-self:start}
+.qs-nada{padding:var(--space-16) var(--space-24);background:var(--color-background-section);border-radius:var(--radius-md);margin-top:var(--space-8)}
+@media(max-width:719px){
+ .qs-res a{grid-template-columns:1fr}
+ .qs-c{grid-row:auto}
+}
+.sinais-nota{font-size:15px;color:var(--color-text-secondary);margin-top:var(--space-12)}
+/* refinamento 16/12: número da casa e selo nunca quebram; no celular a lista de serviços mostra só os nomes (a busca e as páginas trazem o resto) */
+.uni-n,.tag{white-space:nowrap}
+@media(max-width:719px){
+ .sv-col li a span{display:none}
+ .sv-col li a{padding:10px 0;min-height:44px;justify-content:center}
+ .uni-top{gap:var(--space-8)}
+ .tag{font-size:14px;padding:6px 10px}
 }
