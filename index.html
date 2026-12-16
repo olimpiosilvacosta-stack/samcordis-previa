@@ -25,7 +25,7 @@
 <meta property="og:url" content="https://www.samcordis.com.br/">
 <meta name="claude:search" content="Protótipo navegável da nova página inicial de um hospital de São Gonçalo, para computador e celular. Foto grande da fachada com botões de marcar e ver resultado, cartões de como podemos te ajudar, emergência 24h com sinais de alerta, fotos reais da estrutura, especialidades e exames em blocos, convênios com os logos e busca, horários de marcação, resultados, as duas unidades, hospital e centro médico, e dicas de saúde do blog.">
 <link rel="preload" as="image" href="img/fachada.webp" imagesrcset="img/fachada-800.webp 800w, img/fachada.webp 1400w, img/fachada-2000.webp 1997w" imagesizes="(min-width:900px) calc(100vw - 48px), 100vw" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=f869e766">
+<link rel="stylesheet" href="css/site.css?v=1cd07516">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -268,7 +268,7 @@
  <symbol id="l-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
 </svg>
 
-<div class="prev">Prévia do site novo, para revisão do hospital. O site oficial continua em samcordis.com.br</div>
+<div class="prev">Prévia do site novo, para revisão do hospital. O site oficial continua em samcordis.com.br.</div>
 
 <div class="em"><div class="w">
  <span><b>Emergência 24h</b><span class="onde"> · Rua Dr. Nilo Peçanha, 391, São Gonçalo</span></span>
@@ -281,7 +281,7 @@
  <div class="w">
   <a class="logo" href="index.html" aria-label="Hospital Samcordis, início"><img src="img/logo.png" alt="Hospital Samcordis" width="520" height="151"></a>
   <nav class="menu" aria-label="Principal">
-   <a href="emergencia-24h.html">Emergência</a><a href="especialidades.html">Especialidades</a><a href="exames.html">Exames</a><a href="convenios.html">Convênios</a><a href="unidades.html">Unidades</a>
+   <a href="emergencia-24h.html">Emergência</a><a href="marcar.html">Marcar</a><a href="especialidades.html">Especialidades</a><a href="exames.html">Exames</a><a href="convenios.html">Convênios</a><a href="unidades.html">Unidades</a>
   </nav>
   <a class="pill pet" href="resultados.html">Resultados de exames</a>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="gaveta" aria-label="Abrir menu"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-menu"/></svg><span aria-hidden="true">Menu</span></button>
@@ -324,16 +324,16 @@
   <h2>Emergência 24 horas</h2>
   <div class="cart duo" style="margin-top:22px">
    <div>
-    <p class="intro">Equipe médica e de enfermagem de plantão todos os dias, com exames de imagem e laboratório dentro do hospital. Não precisa marcar.</p>
+    <p class="intro">Equipe médica e de enfermagem de plantão todos os dias, e laboratório aberto 24 horas. Não precisa marcar.</p>
     <h3 style="margin-top:18px">Procure a emergência se tiver</h3>
     <ul class="sinais">
      <li>Dor ou aperto no peito</li>
      <li>Falta de ar, desmaio ou coração disparado</li>
-     <li>Pressão muito alta, ou açúcar no sangue muito alto ou muito baixo</li>
+     <li>Pressão muito alta</li>
+     <li>Açúcar no sangue muito alto ou muito baixo</li>
      <li>Dor forte na barriga</li>
-     <li>Ferimento, corte ou queimadura</li>
     </ul>
-    <p class="alerta"><b>Boca torta, fraqueza de um lado ou fala enrolada? Dor no peito com falta de ar ou desmaio?</b> Ligue 192. O SAMU já chega atendendo e leva ao lugar certo.</p>
+    <p class="alerta"><b>Boca torta, fraqueza de um lado ou fala enrolada? Dor no peito com falta de ar ou desmaio?</b> <a href="tel:192">Ligue 192</a>. O SAMU já chega atendendo e leva ao lugar certo.</p>
     <div class="acts">
      <a class="pill red" href="tel:+552137158000"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-tel"/></svg>Ligar (21) 3715-8000</a>
      <a class="pill lin" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota</a>
@@ -358,7 +358,7 @@
 <section id="convenios">
  <div class="w">
   <h2>Convênios</h2>
-  <p class="intro">Atendemos os planos abaixo e particular, com parcelamento em até 18 vezes.</p>
+  <p class="intro">Atendemos os planos abaixo e particular. Procedimentos particulares podem ser parcelados em até 18 vezes.</p>
   <label class="busca"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-lupa"/></svg><input id="q" type="search" autocomplete="off" placeholder="Procure o seu plano" aria-label="Procure o seu plano"></label>
   <p id="contagem" class="sr" aria-live="polite"></p>
   <ul id="lista" data-limite="auto"><li data-n="Allianz"><img src="img/conv/02.webp" alt="" loading="lazy" width="150" height="52"><span>Allianz</span></li><li data-n="Amil"><img src="img/conv/06.webp" alt="" loading="lazy" width="150" height="52"><span>Amil</span></li><li data-n="Bradesco Saúde"><img src="img/conv/05.webp" alt="" loading="lazy" width="150" height="52"><span>Bradesco Saúde</span></li><li data-n="Caberj"><img src="img/conv/04.webp" alt="" loading="lazy" width="150" height="52"><span>Caberj</span></li><li data-n="CAC"><img src="img/conv/03.webp" alt="" loading="lazy" width="150" height="52"><span>CAC</span></li><li data-n="Camperj"><img src="img/conv/28.webp" alt="" loading="lazy" width="150" height="52"><span>Camperj</span></li><li data-n="Capesesp"><img src="img/conv/10.webp" alt="" loading="lazy" width="150" height="52"><span>Capesesp</span></li><li data-n="Care Plus"><img src="img/conv/19.webp" alt="" loading="lazy" width="150" height="52"><span>Care Plus</span></li><li data-n="Dix Saúde"><img src="img/conv/08.webp" alt="" loading="lazy" width="150" height="52"><span>Dix Saúde</span></li><li data-n="Eletrobras Eletronuclear"><img src="img/conv/11.webp" alt="" loading="lazy" width="150" height="52"><span>Eletrobras Eletronuclear</span></li><li data-n="Eletros"><img src="img/conv/12.webp" alt="" loading="lazy" width="150" height="52"><span>Eletros</span></li><li data-n="Embratel"><img src="img/conv/01.webp" alt="" loading="lazy" width="150" height="52"><span>Embratel</span></li><li data-n="Firjan"><img src="img/conv/13.webp" alt="" loading="lazy" width="150" height="52"><span>Firjan</span></li><li data-n="Funcef"><img src="img/conv/14.webp" alt="" loading="lazy" width="150" height="52"><span>Funcef</span></li><li data-n="Gama Saúde"><img src="img/conv/15.webp" alt="" loading="lazy" width="150" height="52"><span>Gama Saúde</span></li><li data-n="GEAP Saúde"><img src="img/conv/33.webp" alt="" loading="lazy" width="150" height="52"><span>GEAP Saúde</span></li><li data-n="Golden Cross"><img src="img/conv/16.webp" alt="" loading="lazy" width="150" height="52"><span>Golden Cross</span></li><li data-n="HealthMed"><img src="img/conv/30.webp" alt="" loading="lazy" width="150" height="52"><span>HealthMed</span></li><li data-n="Integral Saúde Caberj"><img src="img/conv/17.webp" alt="" loading="lazy" width="150" height="52"><span>Integral Saúde Caberj</span></li><li data-n="Ipalerj Saúde"><img src="img/conv/18.webp" alt="" loading="lazy" width="150" height="52"><span>Ipalerj Saúde</span></li><li data-n="Klini Saúde"><img src="img/conv/31.webp" alt="" loading="lazy" width="150" height="52"><span>Klini Saúde</span></li><li data-n="Leve Saúde"><img src="img/conv/32.webp" alt="" loading="lazy" width="150" height="52"><span>Leve Saúde</span></li><li data-n="Mediservice"><img src="img/conv/21.webp" alt="" loading="lazy" width="150" height="52"><span>Mediservice</span></li><li data-n="Next Saúde"><img src="img/conv/27.webp" alt="" loading="lazy" width="150" height="52"><span>Next Saúde</span></li><li data-n="Omint"><img src="img/conv/22.webp" alt="" loading="lazy" width="150" height="52"><span>Omint</span></li><li data-n="Petrobras"><img src="img/conv/09.webp" alt="" loading="lazy" width="150" height="52"><span>Petrobras</span></li><li data-n="Petrobras Reduc"><img src="img/conv/23.webp" alt="" loading="lazy" width="150" height="52"><span>Petrobras Reduc</span></li><li data-n="Plam CNEN"><img src="img/conv/07.webp" alt="" loading="lazy" width="150" height="52"><span>Plam CNEN</span></li><li data-n="Porto Seguro Saúde"><img src="img/conv/29.webp" alt="" loading="lazy" width="150" height="52"><span>Porto Seguro Saúde</span></li><li data-n="Postal Saúde"><img src="img/conv/24.webp" alt="" loading="lazy" width="150" height="52"><span>Postal Saúde</span></li><li data-n="Real Grandeza"><img src="img/conv/25.webp" alt="" loading="lazy" width="150" height="52"><span>Real Grandeza</span></li><li data-n="SulAmérica"><img src="img/conv/26.webp" alt="" loading="lazy" width="150" height="52"><span>SulAmérica</span></li><li data-n="Yasuda Marítima"><img src="img/conv/20.webp" alt="" loading="lazy" width="150" height="52"><span>Yasuda Marítima</span></li></ul>
@@ -372,7 +372,7 @@
  <div class="w duo">
   <div>
    <h2>Marcação de consultas e exames</h2>
-   <p class="intro">Tenha em mãos o pedido médico e a carteirinha do convênio.</p>
+   <p class="intro">Tenha em mãos a carteirinha do convênio e, se for exame, o pedido médico.</p>
    <p class="agora" id="agora" data-horario="marcacao" hidden></p>
    <div class="acts" style="margin-top:14px">
     <a class="pill wa" href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Quero%20marcar%20consulta%20ou%20exame."><svg aria-hidden="true" focusable="false" class="i"><use href="#i-wa"/></svg>WhatsApp (21) 96761-1379</a>
@@ -406,7 +406,7 @@
 <section id="estrutura">
  <div class="w">
   <h2>Estrutura</h2>
-  <p class="intro">Do diagnóstico à terapia intensiva, no mesmo prédio. Em São Gonçalo desde 1980.</p>
+  <p class="intro">Do diagnóstico à terapia intensiva, na mesma rua. Em São Gonçalo desde 1980.</p>
   <div class="fotos">
    <figure><img src="img/hemodinamica.webp" srcset="img/hemodinamica.webp 600w, img/hemodinamica-1200.webp 1200w" sizes="(min-width:900px) 560px, 50vw" width="600" height="400" loading="lazy" alt="Sala de comando da hemodinâmica"><figcaption><b>Hemodinâmica</b>Cateterismo, angioplastia e ablação</figcaption></figure>
    <figure><img src="img/cti.webp" srcset="img/cti.webp 600w, img/cti-1200.webp 1200w" sizes="(min-width:900px) 560px, 50vw" width="600" height="400" loading="lazy" alt="Leito do CTI"><figcaption><b>CTI e Unidade Coronária</b>18 leitos de CTI e 12 de Unidade Coronária</figcaption></figure>
@@ -421,7 +421,7 @@
   <ul class="blocos" id="esp"><li><a href="especialidades.html#cardiologia"><b>Cardiologia</b><span>Consultas, emergência e cirurgia</span></a></li><li><a href="especialidades.html#hemodinamica-cateterismo"><b>Hemodinâmica</b><span>Cateterismo, angioplastia e ablação</span></a></li><li><a href="especialidades.html#neurocirurgia"><b>Neurocirurgia</b><span>Tumores cerebrais e hérnia de disco</span></a></li><li><a href="especialidades.html#ortopedia"><b>Ortopedia e traumatologia</b><span>Próteses e reconstruções</span></a></li><li><a href="especialidades.html#cirurgia-toracica"><b>Cirurgia torácica</b><span>Pulmão e traqueia</span></a></li><li><a href="especialidades.html#cirurgia-geral"><b>Cirurgia geral</b><span>Videolaparoscopia</span></a></li><li><a href="especialidades.html#estetica"><b>Estética</b><span>Peeling, toxina botulínica e preenchimento</span></a></li><li><a class="todas" href="especialidades.html"><b>Todas as especialidades <span aria-hidden="true">→</span></b></a></li></ul>
   <div class="sep" id="exames"></div>
   <h2>Exames</h2>
-  <ul class="blocos" id="exa"><li><a href="exames.html#laboratorio"><b>Laboratório</b><span>Sangue, urina, hormônios e sorologias</span></a></li><li><a href="exames.html#ecocardiograma"><b>Ecocardiograma</b><span>Ultrassom do coração com Doppler</span></a></li><li><a href="exames.html#teste-ergometrico"><b>Teste ergométrico</b><span>Coração no esforço</span></a></li><li><a href="exames.html#holter-mapa"><b>Holter e MAPA</b><span>Coração e pressão por 24 horas</span></a></li><li><a href="exames.html#tomografia"><b>Tomografia</b><span>Órgãos e vasos em cortes</span></a></li><li><a href="exames.html#ultrassonografia"><b>Ultrassonografia</b><span>Órgãos e vasos</span></a></li><li><a href="exames.html#radiografia"><b>Radiografia</b><span>Ossos, tórax e abdômen</span></a></li><li><a href="exames.html#endoscopia-broncoscopia"><b>Endoscopia e broncoscopia</b><span>Vias aéreas e aparelho digestivo</span></a></li></ul>
+  <ul class="blocos" id="exa"><li><a href="exames.html#laboratorio"><b>Laboratório</b><span>Sangue, urina, hormônios e sorologias</span></a></li><li><a href="exames.html#ecocardiograma"><b>Ecocardiograma</b><span>Ultrassom do coração com Doppler</span></a></li><li><a href="exames.html#teste-ergometrico"><b>Teste ergométrico</b><span>Coração no esforço</span></a></li><li><a href="exames.html#holter-mapa"><b>Holter e MAPA</b><span>Coração e pressão por 24 horas</span></a></li><li><a href="exames.html#tomografia"><b>Tomografia</b><span>Órgãos e vasos em cortes</span></a></li><li><a href="exames.html#ultrassonografia"><b>Ultrassonografia</b><span>Órgãos e vasos</span></a></li><li><a href="exames.html#radiografia"><b>Radiografia</b><span>Ossos, tórax e abdome</span></a></li><li><a href="exames.html#endoscopia-broncoscopia"><b>Endoscopia e broncoscopia</b><span>Vias aéreas e aparelho digestivo</span></a></li></ul>
   <a class="pill lin" href="exames.html" style="margin-top:18px">Todos os exames</a>
  </div>
 </section>
@@ -452,7 +452,7 @@
 <section id="dicas">
  <div class="w">
   <h2>Dicas de saúde</h2>
-  <div class="dicas-tx"><a href="dicas-dor-no-peito.html"><h3>Dor no peito: quando pode ser infarto e o que fazer</h3><p>Os sinais do infarto, o que fazer nos primeiros minutos e por que não esperar passar.</p><span class="ler">Leitura de 3 minutos <span aria-hidden="true">→</span></span></a><a href="dicas-pressao-alta.html"><h3>Pressão alta: quais valores preocupam e quando ir à emergência</h3><p>A classificação da diretriz brasileira de 2025, como medir em casa e quando é urgência.</p><span class="ler">Leitura de 4 minutos <span aria-hidden="true">→</span></span></a><a href="dicas-cateterismo.html"><h3>Cateterismo cardíaco: como é feito, preparo e recuperação</h3><p>O que acontece no exame, como se preparar e os cuidados em casa depois.</p><span class="ler">Leitura de 3 minutos <span aria-hidden="true">→</span></span></a></div>
+  <div class="dicas-tx"><a href="dicas-dor-no-peito.html"><h3>Dor no peito: quando pode ser infarto e o que fazer</h3><p>Os sinais do infarto, o que fazer nos primeiros minutos e por que não esperar passar.</p><span class="ler">Leitura de 3 minutos <span aria-hidden="true">→</span></span></a><a href="dicas-pressao-alta.html"><h3>Pressão alta: quais valores preocupam e quando ir à emergência</h3><p>A classificação da diretriz brasileira de 2025, como medir em casa e quando é urgência.</p><span class="ler">Leitura de 4 minutos <span aria-hidden="true">→</span></span></a><a href="dicas-cateterismo.html"><h3>Cateterismo cardíaco: como é feito, preparo e recuperação</h3><p>O que acontece no exame, como se preparar e os cuidados em casa depois.</p><span class="ler">Leitura de 4 minutos <span aria-hidden="true">→</span></span></a></div>
   <p class="todas-dicas"><a href="dicas.html">Todas as dicas de saúde <span aria-hidden="true">→</span></a></p>
  </div>
 </section>
@@ -462,9 +462,9 @@
  <svg class="marca-d" aria-hidden="true" focusable="false" viewBox="0 0 353 352"><use href="#l-coracao"/></svg>
  <div class="w">
   <div class="fg">
-   <div><img src="img/logo-branco.png" alt="Hospital Samcordis" width="520" height="151" style="height:46px;width:auto;margin-bottom:14px"><p>Hospital de alta complexidade em São Gonçalo, com foco em cardiologia e clínica médica. Em atividade desde 1980.</p></div>
+   <div><img src="img/logo-branco.png" alt="Hospital Samcordis" width="520" height="151" loading="lazy" decoding="async" style="height:46px;width:auto;margin-bottom:14px"><p>Hospital de alta complexidade em São Gonçalo, com foco em cardiologia e clínica médica. Em atividade desde 1980.</p></div>
    <div><h2>Paciente</h2><ul><li><a href="emergencia-24h.html">Emergência 24h</a></li><li><a href="marcar.html">Marcação</a></li><li><a href="resultados.html">Resultados de exames</a></li><li><a href="convenios.html">Convênios</a></li><li><a href="internacao.html">Internação e visitas</a></li><li><a href="dicas.html">Dicas de saúde</a></li><li><a href="ouvidoria.html">Ouvidoria</a></li></ul></div>
-   <div><h2>Contato</h2><ul><li>Geral <a href="tel:+552137158000">(21) 3715-8000</a></li><li>Marcação <a href="tel:+552137158008">(21) 3715-8008</a></li><li>WhatsApp <a href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Quero%20marcar%20consulta%20ou%20exame.">(21) 96761-1379</a></li><li><a href="mailto:contato@samcordis.com.br">contato@samcordis.com.br</a></li><li><a href="https://www.instagram.com/hospital_samcordis/">Instagram</a> · <a href="https://www.facebook.com/hospitalsamcordis">Facebook</a></li></ul></div>
+   <div><h2>Contato</h2><ul><li>Central 24h <a href="tel:+552137158000">(21) 3715-8000</a></li><li>Marcação <a href="tel:+552137158008">(21) 3715-8008</a></li><li>WhatsApp <a href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Quero%20marcar%20consulta%20ou%20exame.">(21) 96761-1379</a></li><li><a href="mailto:contato@samcordis.com.br">contato@samcordis.com.br</a></li><li><a href="https://www.instagram.com/hospital_samcordis/">Instagram</a> · <a href="https://www.facebook.com/hospitalsamcordis">Facebook</a></li></ul></div>
    <div><h2>Institucional</h2><ul><li><a href="sobre.html">O hospital</a></li><li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li><li><a href="area-do-medico.html">Área do médico</a></li><li><a href="privacidade.html">Política de privacidade</a></li></ul></div>
   </div>
   <div class="legal">
@@ -482,6 +482,6 @@
  <a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Rota</a>
 </nav>
 
-<script src="js/site.js?v=d5649500" defer></script>
+<script src="js/site.js?v=0c91b4a7" defer></script>
 </body>
 </html>

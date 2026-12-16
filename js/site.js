@@ -29,10 +29,17 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&g.classList.contains('on')){
 /* Aberto agora, pela hora de Brasília. Horários confirmados no site antigo. */
 const HORARIOS={
  marcacao:{fecha:x=>x>=1&&x<=5?20*60:x===6?13*60:0,aberto:h=>`Marcação aberta agora, até as ${h}h`,fechado:p=>`Marcação fechada agora. Abre ${p} às 7h.`},
- cm:{fecha:x=>x>=1&&x<=4?18*60:x===5?17*60:0,aberto:h=>`Aberto agora, até as ${h}h`,fechado:p=>`Fechado agora. Abre ${p} às 7h`}};
+ cm:{fecha:x=>x>=1&&x<=4?18*60:x===5?17*60:0,aberto:h=>`Aberto agora, até as ${h}h`,fechado:p=>`Fechado agora. Abre ${p} às 7h.`}};
 const P=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
 const dia=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(P.weekday),min=(+P.hour)*60+(+P.minute),nome=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+/* Feriado: não sabemos o horário do dia, então o aviso pede para confirmar. */
+const ymd=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(x=>[x.type,+x.value]));
+const feriado=(()=>{const y=ymd.year,a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f2=Math.floor((b+8)/25),g2=Math.floor((b-f2+1)/3),h=(19*a+b-d-g2+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mes=Math.floor((h+l-7*m+114)/31),dd=((h+l-7*m+114)%31)+1;
+ const pascoa=Date.UTC(y,mes-1,dd),hoje=Date.UTC(y,ymd.month-1,ymd.day),dif=Math.round((hoje-pascoa)/864e5);
+ const fixos=['1-1','4-21','4-23','5-1','9-7','10-12','11-2','11-15','11-20','12-25'];
+ return fixos.includes(ymd.month+'-'+ymd.day)||[-48,-47,-2,60].includes(dif);})();
 $$('[data-horario]').forEach(el=>{const H=HORARIOS[el.dataset.horario];if(!H)return;const f=H.fecha;
+ if(feriado){el.textContent='Hoje é feriado. Confirme o horário pelo WhatsApp.';el.classList.add('fechado');el.hidden=false;return;}
  if(f(dia)&&min>=420&&min<f(dia))el.textContent=H.aberto(f(dia)/60);
  else{let k=1;while(!f((dia+k)%7))k++;el.textContent=H.fechado((f(dia)&&min<420)?'hoje':(k===1?'amanhã':nome[(dia+k)%7]));el.classList.add('fechado');}
  el.hidden=false;});
@@ -79,9 +86,9 @@ document.querySelectorAll('form[data-prev]').forEach(function(f){
  function monta(){
   var v=oque.value,m='Olá! Quero marcar ';
   if(!v) m+='consulta ou exame.';
-  else{var p=v.split('|'); m+=(p[0]==='c'?'uma consulta de '+p[1]:'o exame: '+p[1])+'.';}
+  else{var p=v.split('|'); m+=(p[0]==='c'?'uma consulta de '+p[1].toLowerCase():p[1].toLowerCase())+'.';}
   if(conv.value==='Particular') m+=' Vai ser particular.';
-  else if(conv.value==='outro') m+=' Vocês atendem o meu plano?';
+  else if(conv.value==='outro') m+=' Vocês atendem o meu plano? Ele é: ';
   else if(conv.value) m+=' Convênio: '+conv.value+'.';
   txt.textContent=m; campo.value=m;
  }
