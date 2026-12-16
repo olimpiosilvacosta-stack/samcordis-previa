@@ -520,7 +520,7 @@ thead th{font-size:14px;font-weight:650;color:var(--color-text-secondary);border
 .todas-dicas{margin-top:var(--space-32)}
 .todas-dicas a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;text-decoration:none}
 .todas-dicas a:hover{text-decoration:underline}
-.lista-dicas a:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:var(--space-48);padding-bottom:var(--space-32);border-bottom:1px solid var(--color-border-default)}
+.lista-dicas a:first-child{grid-column:span 2;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr auto auto auto auto 1fr;column-gap:var(--space-32)}
 .lista-dicas a:first-child>*{grid-column:2}
 .lista-dicas a:first-child h2{grid-row:3}
 .lista-dicas a:first-child p{grid-row:4;font-size:17px}
@@ -608,7 +608,9 @@ thead th{font-size:14px;font-weight:650;color:var(--color-text-secondary);border
  .passos.quatro li:nth-child(3){padding-left:0;border-left:0}
  .passos.quatro li:nth-child(n+3){border-top:1px solid var(--color-border-default)}
  .dicas{grid-template-columns:1fr 1fr}
- .lista-dicas a:first-child{grid-column:1/-1}
+ .lista-dicas a:first-child{grid-column:auto;display:flex}
+ .lista-dicas a:first-child img{margin-bottom:var(--space-16);aspect-ratio:3/2}
+ .lista-dicas a:first-child h2{font-size:1.25rem}
 }
 @media(max-width:899px){
  .duo,.cart.duo,#perguntas .w,.item,.art{grid-template-columns:1fr}
