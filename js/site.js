@@ -2,22 +2,28 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
-/* Busca de convênios: filtra a lista já escrita no HTML. */
+/* Busca de convênios: filtra a lista já escrita no HTML. Sem acento, sem maiúscula, por parte do nome. */
 const lista=$('#lista');
 if(lista){
- const q=$('#q'),nada=$('#nada'),mais=$('#mais'),cont=$('#contagem'),itens=$$('#lista li');
- const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ const q=$('#q'),nada=$('#nada'),mais=$('#mais'),cont=$('#contagem'),limpar=$('#limpar'),itens=$$('#lista li');
+ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
  const limitado=lista.dataset.limite==='auto';let todos=!limitado;
- const draw=()=>{const t=norm(q.value.trim());let n=0;
+ const draw=()=>{const bruto=q.value.trim(),t=norm(bruto);let n=0;
   const lim=(t||todos)?Infinity:(innerWidth<1000?12:18);
   itens.forEach(li=>{const ok=!t||norm(li.dataset.n).includes(t);li.hidden=!ok;if(ok){li.classList.toggle('oculto',n>=lim);n++;}});
   nada.style.display=n?'none':'block';
-  cont.textContent=t?(n?n+(n>1?' planos encontrados':' plano encontrado'):'Nenhum plano encontrado'):'';
-  if(!n)$('#nadawa').href='https://wa.me/5521967611379?text='+encodeURIComponent('Olá! Vocês atendem o plano '+q.value.trim()+'?');
+  if(limpar)limpar.hidden=!bruto;
+  cont.textContent=t?(n?n+(n>1?' planos encontrados':' plano encontrado'):'Nenhum plano com esse nome na lista'):(n>lim?'Mostrando '+lim+' de '+n+' planos':n+' planos na lista');
+  if(!n)$('#nadawa').href='https://wa.me/5521967611379?text='+encodeURIComponent('Olá! Vocês atendem o plano '+bruto+'?');
   if(mais)mais.style.display=(n>lim)?'inline-flex':'none';};
- if(mais)mais.addEventListener('click',()=>{todos=true;draw();});
+ if(mais)mais.addEventListener('click',()=>{todos=true;draw();q.focus();});
+ if(limpar)limpar.addEventListener('click',()=>{q.value='';draw();q.focus();});
  q.addEventListener('input',draw);draw();
 }
+
+/* Celular: a barra de baixo sai enquanto um campo está em foco, para o teclado aberto não cobrir o campo. */
+document.addEventListener('focusin',e=>{if(e.target.matches('input,select,textarea'))document.body.classList.add('digitando');});
+document.addEventListener('focusout',e=>{if(e.target.matches('input,select,textarea'))document.body.classList.remove('digitando');});
 
 /* Menu do celular. */
 const b=$('#burger'),g=$('#gaveta');

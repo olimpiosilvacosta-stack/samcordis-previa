@@ -26,7 +26,7 @@
 <meta property="og:url" content="https://www.samcordis.com.br/">
 <meta name="claude:search" content="Protótipo navegável da nova página inicial de um hospital de São Gonçalo: abertura branca com a fachada à direita, acessos rápidos, o hospital em números, emergência 24 horas com sinais de alerta e SAMU, mosaico da estrutura, especialidades, procedimentos e exames, convênios com logos e busca, agendamento, resultados, as duas unidades e dicas de saúde.">
 <link rel="preload" as="image" href="img/fachada.webp" imagesrcset="img/fachada-800.webp 800w, img/fachada.webp 1400w, img/fachada-2000.webp 1997w" imagesizes="(min-width:1180px) 620px, (min-width:720px) 50vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=f47e92af">
+<link rel="stylesheet" href="css/site.css?v=1cbf8a3b">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -309,8 +309,8 @@
 <section class="abre" data-sem-fixo>
  <div class="w abre-g">
   <div class="abre-tx">
-   <p class="abre-loc"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>São Gonçalo, RJ · desde 1980</p>
-   <h1>Hospital Samcordis. <span>Cuidado especializado, perto de você.</span></h1>
+   <p class="abre-loc"><b>Hospital Samcordis</b><span class="sep" aria-hidden="true">·</span><span class="nw">São Gonçalo, RJ · desde 1980</span></p>
+   <h1>Cuidado especializado, perto de você.</h1>
    <p class="lead">Emergência clínica e cardiológica 24 horas, atendimento especializado e estrutura hospitalar de alta complexidade em São Gonçalo.</p>
    <div class="acts">
     <a class="btn pri" href="marcar.html"><svg aria-hidden="true" focusable="false" class="i"><use href="#l-cal"/></svg>Agendar consulta ou exame</a>
@@ -323,39 +323,23 @@
    </div>
   </div>
   <figure class="abre-ft">
-   <img src="img/fachada.webp" srcset="img/fachada-800.webp 800w, img/fachada.webp 1400w, img/fachada-2000.webp 1997w" sizes="(min-width:1180px) 620px, (min-width:720px) 50vw, 100vw" width="1400" height="1050" alt="Fachada do Hospital Samcordis, com a faixa Emergência Cardiológica 24h" fetchpriority="high">
-   <figcaption>O hospital, na Rua Dr. Nilo Peçanha, 391. O centro médico fica na mesma rua, no 346.</figcaption>
+   <img src="img/fachada.webp" srcset="img/fachada-800.webp 800w, img/fachada.webp 1400w, img/fachada-2000.webp 1997w" sizes="(min-width:1180px) 650px, (min-width:900px) 52vw, 100vw" width="1400" height="1050" alt="Fachada do Hospital Samcordis, com a faixa Emergência Cardiológica 24h" fetchpriority="high">
+   <figcaption>O hospital fica no número 391 da Rua Dr. Nilo Peçanha. O centro médico, no 346 da mesma rua.</figcaption>
   </figure>
  </div>
 </section>
 
-<nav class="atalhos" aria-label="Acessos rápidos">
+<section class="atalhos" aria-labelledby="ajuda-t">
  <div class="w">
+  <h2 id="ajuda-t">Como podemos ajudar?</h2>
   <ul>
-   <li><a class="urg" href="emergencia-24h.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-pulso"/></svg><b>Emergência 24h</b><span>Quando procurar e como chegar</span></a></li>
-   <li><a href="marcar.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-cal"/></svg><b>Agendar</b><span>Consulta ou exame</span></a></li>
-   <li><a href="resultados.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-doc"/></svg><b>Resultados</b><span>Laboratório e imagem</span></a></li>
+   <li><a class="urg" href="emergencia-24h.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-pulso"/></svg><b>Emergência 24 horas</b><span>Quando procurar, telefone e como chegar</span></a></li>
+   <li><a href="marcar.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-cal"/></svg><b>Agendar consulta ou exame</b><span>Pelo WhatsApp ou pelo telefone</span></a></li>
+   <li><a href="resultados.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-doc"/></svg><b>Resultados de exames</b><span>Laboratório, imagens e laudos</span></a></li>
    <li><a href="convenios.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-card"/></svg><b>Convênios</b><span>33 planos e particular</span></a></li>
-   <li><a href="especialidades.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-esteto"/></svg><b>Especialidades</b><span>E procedimentos</span></a></li>
-   <li><a href="unidades.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-pin"/></svg><b>Unidades</b><span>Hospital e centro médico</span></a></li>
+   <li><a href="especialidades.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-esteto"/></svg><b>Especialidades</b><span>Consultas, cirurgias e hemodinâmica</span></a></li>
+   <li><a href="unidades.html"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-pin"/></svg><b>Unidades e como chegar</b><span>Hospital, Nº 391, e centro médico, Nº 346</span></a></li>
   </ul>
- </div>
-</nav>
-
-<section class="inst" id="hospital">
- <div class="w inst-g">
-  <figure class="inst-ft"><img src="img/hemodinamica.webp" srcset="img/hemodinamica.webp 600w, img/hemodinamica-1200.webp 1200w" sizes="(min-width:1180px) 500px, (min-width:720px) 42vw, 100vw" width="600" height="400" loading="lazy" alt="Sala de comando da hemodinâmica, com monitores e o equipamento de cateterismo ao fundo"><figcaption>Hemodinâmica: cateterismo, angioplastia e ablação</figcaption></figure>
-  <div class="inst-tx">
-   <h2>Desde 1980 em São Gonçalo</h2>
-   <p class="intro">O Samcordis começou como uma unidade pequena e cresceu até se tornar um hospital de alta complexidade, com foco em cardiologia e clínica médica. Emergência, hemodinâmica, CTI, Unidade Coronária e centro cirúrgico ficam no hospital; consultas e exames, no centro médico, na mesma rua.</p>
-   <dl class="numeros">
-    <div><dt>24h</dt><dd>Emergência clínica e cardiológica, todos os dias</dd></div>
-    <div><dt>18</dt><dd>Leitos de CTI</dd></div>
-    <div><dt>12</dt><dd>Leitos de Unidade Coronária</dd></div>
-    <div><dt>7</dt><dd>Leitos de observação na emergência</dd></div>
-   </dl>
-   <a class="ir" href="sobre.html">Conheça o hospital<svg aria-hidden="true" focusable="false" class="i"><use href="#l-seta"/></svg></a>
-  </div>
  </div>
 </section>
 
@@ -366,14 +350,14 @@
     <p class="em-rot"><span class="pt" aria-hidden="true"></span>Emergência 24 horas</p>
     <h2>Sem marcação, todos os dias, a qualquer hora</h2>
     <p class="intro">Equipe médica e de enfermagem de plantão e laboratório aberto 24 horas.</p>
+    <div class="acts">
+     <a class="btn red" href="tel:+552137158000"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-tel"/></svg>Ligar (21) 3715-8000</a>
+     <a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota até o Nº 391</a>
+    </div>
     <dl class="chegada">
      <div><dt>Endereço</dt><dd>Rua Dr. Nilo Peçanha, 391, Estrela do Norte, São Gonçalo</dd></div>
      <div><dt>Traga</dt><dd>Documento com foto, carteirinha do convênio e a lista dos remédios que usa</dd></div>
     </dl>
-    <div class="acts">
-     <a class="btn red" href="tel:+552137158000"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-tel"/></svg>Ligar (21) 3715-8000</a>
-     <a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota</a>
-    </div>
    </div>
    <div class="em-b">
     <h3>Procure a emergência se tiver</h3>
@@ -391,16 +375,33 @@
  </div>
 </section>
 
+<section class="inst" id="hospital">
+ <div class="w inst-g">
+  <div class="inst-tx">
+   <h2>Desde 1980 em São Gonçalo</h2>
+   <p class="intro">O Samcordis começou como uma unidade pequena e cresceu até se tornar um hospital de alta complexidade, com foco em cardiologia e clínica médica. Emergência, hemodinâmica, CTI, Unidade Coronária e centro cirúrgico ficam no hospital; consultas e exames, no centro médico, na mesma rua.</p>
+   <dl class="numeros">
+    <div><dt>24h</dt><dd>Emergência clínica e cardiológica, todos os dias</dd></div>
+    <div><dt>18</dt><dd>Leitos de CTI</dd></div>
+    <div><dt>12</dt><dd>Leitos de Unidade Coronária</dd></div>
+    <div><dt>7</dt><dd>Leitos de observação na emergência</dd></div>
+   </dl>
+   <a class="ir" href="sobre.html">Conheça a história e a estrutura<svg aria-hidden="true" focusable="false" class="i"><use href="#l-seta"/></svg></a>
+  </div>
+  <figure class="inst-ft"><img src="img/centro-cirurgico.webp" srcset="img/centro-cirurgico.webp 600w, img/centro-cirurgico-1200.webp 1200w" sizes="(min-width:1180px) 560px, (min-width:900px) 45vw, 100vw" width="600" height="400" loading="lazy" alt="Sala do centro cirúrgico, com focos cirúrgicos sobre a mesa de operação"><figcaption>Centro cirúrgico do hospital</figcaption></figure>
+ </div>
+</section>
+
 <section class="estru" id="estrutura">
  <div class="w">
   <div class="sec-cab">
-   <h2>Estrutura</h2>
-   <p class="intro">Do diagnóstico à terapia intensiva, na mesma rua.</p>
+   <h2>Estrutura para o paciente cardíaco e grave</h2>
+   <p class="intro">Hemodinâmica, terapia intensiva e Unidade Coronária no mesmo prédio da emergência.</p>
   </div>
   <div class="mosaico">
-   <figure class="m-a"><img src="img/cti.webp" srcset="img/cti.webp 600w, img/cti-1200.webp 1200w" sizes="(min-width:1180px) 720px, 100vw" width="600" height="400" loading="lazy" alt="Leito do CTI com monitor e equipamentos"><figcaption><b>CTI</b>18 leitos de terapia intensiva</figcaption></figure>
+   <figure class="m-a"><img src="img/hemodinamica-1200.webp" srcset="img/hemodinamica.webp 600w, img/hemodinamica-1200.webp 1200w" sizes="(min-width:1180px) 720px, 100vw" width="1200" height="800" loading="lazy" alt="Sala de comando da hemodinâmica, com monitores e o equipamento de cateterismo ao fundo"><figcaption><b>Hemodinâmica</b>Cateterismo, angioplastia e ablação, no hospital</figcaption></figure>
+   <figure><img src="img/cti.webp" srcset="img/cti.webp 600w, img/cti-1200.webp 1200w" sizes="(min-width:1180px) 500px, 100vw" width="600" height="400" loading="lazy" alt="Leito do CTI com monitor e equipamentos"><figcaption><b>CTI</b>18 leitos de terapia intensiva</figcaption></figure>
    <figure><img src="img/unidade-coronaria.webp" srcset="img/unidade-coronaria.webp 600w, img/unidade-coronaria-1200.webp 1200w" sizes="(min-width:1180px) 500px, 100vw" width="600" height="400" loading="lazy" alt="Leito da Unidade Coronária"><figcaption><b>Unidade Coronária</b>12 leitos para o paciente cardíaco grave</figcaption></figure>
-   <figure><img src="img/centro-cirurgico.webp" srcset="img/centro-cirurgico.webp 600w, img/centro-cirurgico-1200.webp 1200w" sizes="(min-width:1180px) 500px, 100vw" width="600" height="400" loading="lazy" alt="Sala do centro cirúrgico"><figcaption><b>Centro cirúrgico</b>Cirurgias de alta complexidade</figcaption></figure>
   </div>
  </div>
 </section>
@@ -422,53 +423,43 @@
     <h2>Convênios</h2>
     <p class="intro">Atendemos 33 planos e particular. Procedimentos particulares podem ser parcelados em até 18 vezes.</p>
    </div>
-   <label class="busca"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-lupa"/></svg><input id="q" type="search" autocomplete="off" placeholder="Procure o seu plano" aria-label="Procure o seu plano"></label>
+   <div class="busca-c"><label for="q">Procure o seu plano</label><div class="busca"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-lupa"/></svg><input id="q" type="search" autocomplete="off" placeholder="Ex.: Amil, Bradesco, Unimed" aria-describedby="contagem"><button type="button" id="limpar" hidden>Limpar</button></div><p id="contagem" class="contagem" aria-live="polite"></p></div>
   </div>
-  <p id="contagem" class="sr" aria-live="polite"></p>
   <ul id="lista" data-limite="auto"><li data-n="Allianz"><img src="img/conv/02.webp" alt="" loading="lazy" width="150" height="52"><span>Allianz</span></li><li data-n="Amil"><img src="img/conv/06.webp" alt="" loading="lazy" width="150" height="52"><span>Amil</span></li><li data-n="Bradesco Saúde"><img src="img/conv/05.webp" alt="" loading="lazy" width="150" height="52"><span>Bradesco Saúde</span></li><li data-n="Caberj"><img src="img/conv/04.webp" alt="" loading="lazy" width="150" height="52"><span>Caberj</span></li><li data-n="CAC"><img src="img/conv/03.webp" alt="" loading="lazy" width="150" height="52"><span>CAC</span></li><li data-n="Camperj"><img src="img/conv/28.webp" alt="" loading="lazy" width="150" height="52"><span>Camperj</span></li><li data-n="Capesesp"><img src="img/conv/10.webp" alt="" loading="lazy" width="150" height="52"><span>Capesesp</span></li><li data-n="Care Plus"><img src="img/conv/19.webp" alt="" loading="lazy" width="150" height="52"><span>Care Plus</span></li><li data-n="Dix Saúde"><img src="img/conv/08.webp" alt="" loading="lazy" width="150" height="52"><span>Dix Saúde</span></li><li data-n="Eletrobras Eletronuclear"><img src="img/conv/11.webp" alt="" loading="lazy" width="150" height="52"><span>Eletrobras Eletronuclear</span></li><li data-n="Eletros"><img src="img/conv/12.webp" alt="" loading="lazy" width="150" height="52"><span>Eletros</span></li><li data-n="Embratel"><img src="img/conv/01.webp" alt="" loading="lazy" width="150" height="52"><span>Embratel</span></li><li data-n="Firjan"><img src="img/conv/13.webp" alt="" loading="lazy" width="150" height="52"><span>Firjan</span></li><li data-n="Funcef"><img src="img/conv/14.webp" alt="" loading="lazy" width="150" height="52"><span>Funcef</span></li><li data-n="Gama Saúde"><img src="img/conv/15.webp" alt="" loading="lazy" width="150" height="52"><span>Gama Saúde</span></li><li data-n="GEAP Saúde"><img src="img/conv/33.webp" alt="" loading="lazy" width="150" height="52"><span>GEAP Saúde</span></li><li data-n="Golden Cross"><img src="img/conv/16.webp" alt="" loading="lazy" width="150" height="52"><span>Golden Cross</span></li><li data-n="HealthMed"><img src="img/conv/30.webp" alt="" loading="lazy" width="150" height="52"><span>HealthMed</span></li><li data-n="Integral Saúde Caberj"><img src="img/conv/17.webp" alt="" loading="lazy" width="150" height="52"><span>Integral Saúde Caberj</span></li><li data-n="Ipalerj Saúde"><img src="img/conv/18.webp" alt="" loading="lazy" width="150" height="52"><span>Ipalerj Saúde</span></li><li data-n="Klini Saúde"><img src="img/conv/31.webp" alt="" loading="lazy" width="150" height="52"><span>Klini Saúde</span></li><li data-n="Leve Saúde"><img src="img/conv/32.webp" alt="" loading="lazy" width="150" height="52"><span>Leve Saúde</span></li><li data-n="Mediservice"><img src="img/conv/21.webp" alt="" loading="lazy" width="150" height="52"><span>Mediservice</span></li><li data-n="Next Saúde"><img src="img/conv/27.webp" alt="" loading="lazy" width="150" height="52"><span>Next Saúde</span></li><li data-n="Omint"><img src="img/conv/22.webp" alt="" loading="lazy" width="150" height="52"><span>Omint</span></li><li data-n="Petrobras"><img src="img/conv/09.webp" alt="" loading="lazy" width="150" height="52"><span>Petrobras</span></li><li data-n="Petrobras Reduc"><img src="img/conv/23.webp" alt="" loading="lazy" width="150" height="52"><span>Petrobras Reduc</span></li><li data-n="Plam CNEN"><img src="img/conv/07.webp" alt="" loading="lazy" width="150" height="52"><span>Plam CNEN</span></li><li data-n="Porto Seguro Saúde"><img src="img/conv/29.webp" alt="" loading="lazy" width="150" height="52"><span>Porto Seguro Saúde</span></li><li data-n="Postal Saúde"><img src="img/conv/24.webp" alt="" loading="lazy" width="150" height="52"><span>Postal Saúde</span></li><li data-n="Real Grandeza"><img src="img/conv/25.webp" alt="" loading="lazy" width="150" height="52"><span>Real Grandeza</span></li><li data-n="SulAmérica"><img src="img/conv/26.webp" alt="" loading="lazy" width="150" height="52"><span>SulAmérica</span></li><li data-n="Yasuda Marítima"><img src="img/conv/20.webp" alt="" loading="lazy" width="150" height="52"><span>Yasuda Marítima</span></li></ul>
-  <p id="nada">Não encontramos esse nome. <a id="nadawa" href="#">Pergunte pelo WhatsApp</a> se atendemos o seu plano.</p>
+  <p id="nada">Não achamos esse nome na lista. Isso não quer dizer que o plano não é aceito: <a id="nadawa" href="#">pergunte pelo WhatsApp</a> ou ligue para (21) 3715-8008.</p>
   <div class="conv-pe">
-   <button class="btn sec" id="mais" type="button"><span>Ver os 33 convênios</span></button>
-   <p class="nota">A cobertura pode variar entre emergência, consultas, exames e internação. Confirme ao marcar.</p>
+   <button class="btn sec" id="mais" type="button">Ver os 33 convênios</button>
+   <p class="nota">Estar na lista não garante cobertura de todo procedimento. A cobertura muda entre emergência, consultas, exames e internação: confirme ao marcar.</p>
   </div>
  </div>
 </section>
 
 <section class="faixa marc" id="marcar" data-sem-fixo>
  <div class="w marc-g">
-  <div>
-   <h2>Agende sua consulta ou exame</h2>
-   <p class="intro">Pelo WhatsApp ou pelo telefone de marcação. Tenha em mãos a carteirinha do convênio e, se for exame, o pedido médico.</p>
+  <div class="marc-a">
+   <h2>Agendar consulta ou exame</h2>
+   <p class="intro">Tenha em mãos a carteirinha do convênio e, se for exame, o pedido médico. A equipe confirma o dia, o horário e a unidade.</p>
    <p class="agora" id="agora" data-horario="marcacao" hidden></p>
    <div class="acts">
     <a class="btn wa" href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Quero%20marcar%20consulta%20ou%20exame."><svg aria-hidden="true" focusable="false" class="i"><use href="#i-wa"/></svg>WhatsApp (21) 96761-1379</a>
-    <a class="btn sec" href="tel:+552137158008"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-tel"/></svg>(21) 3715-8008</a>
+    <a class="btn sec" href="tel:+552137158008"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-tel"/></svg>Ligar (21) 3715-8008</a>
    </div>
+   <dl class="horas-l">
+    <div><dt>Marcação</dt><dd>Segunda a sexta, 7h às 20h · sábado, 7h às 13h</dd></div>
+    <div><dt>Centro médico</dt><dd>Segunda a quinta, 7h às 18h · sexta, 7h às 17h</dd></div>
+   </dl>
    <a class="ir" href="marcar.html">Montar a mensagem pelo site<svg aria-hidden="true" focusable="false" class="i"><use href="#l-seta"/></svg></a>
   </div>
-  <div class="horas">
-   <h3>Horários</h3>
-   <table>
-    <tr><th scope="row">WhatsApp e telefone de marcação</th><td>Segunda a sexta, 7h às 20h<br>Sábado, 7h às 13h</td></tr>
-    <tr><th scope="row">Centro médico</th><td>Segunda a quinta, 7h às 18h<br>Sexta, 7h às 17h</td></tr>
-    <tr><th scope="row">Emergência</th><td>24 horas, todos os dias</td></tr>
-   </table>
-  </div>
- </div>
-</section>
-
-<section class="resul" id="resultados">
- <div class="w resul-g">
-  <div>
+  <div class="marc-b" id="resultados">
    <h2>Resultados de exames</h2>
-   <p class="intro">Entre com o login e a senha impressos no protocolo que você recebeu no dia do exame. Os portais abrem em outra aba.</p>
-   <p class="nota">Perdeu a senha do protocolo? <a class="linkalto" href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Perdi%20a%20senha%20do%20protocolo%20e%20quero%20ver%20o%20resultado%20do%20meu%20exame.%0ANome%20completo%3A%20%0ADia%20do%20exame%3A%20">Peça pelo WhatsApp</a>.</p>
+   <p class="intro">Use o login e a senha impressos no protocolo do dia do exame.</p>
+   <ul class="portais">
+    <li><a href="resultados.html#laboratorio"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-tubo"/></svg><span><b>Laboratório</b>Sangue, urina, fezes, hormônios e sorologias</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-chev"/></svg></a></li>
+    <li><a href="https://portal-imagem.samcordis.com.br:432/" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-imagem"/></svg><span><b>Imagens do exame</b>Tomografia, ultrassom, radiografia e eco</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-fora"/></svg><span class="sr"> (abre em outra aba)</span></a></li>
+    <li><a href="https://exame-medico.samcordis.com.br:11000/ris/laudo/user/login" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-doc"/></svg><span><b>Laudo</b>O relatório escrito do exame de imagem</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-fora"/></svg><span class="sr"> (abre em outra aba)</span></a></li>
+   </ul>
+   <p class="nota">Perdeu a senha do protocolo? <a href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Perdi%20a%20senha%20do%20protocolo%20e%20quero%20ver%20o%20resultado%20do%20meu%20exame.%0ANome%20completo%3A%20%0ADia%20do%20exame%3A%20">Peça pelo WhatsApp</a>.</p>
   </div>
-  <ul class="portais">
-   <li><a href="resultados.html#portais"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-tubo"/></svg><span><b>Laboratório</b>Sangue, urina, fezes, hormônios e sorologias</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-chev"/></svg></a></li>
-   <li><a href="https://portal-imagem.samcordis.com.br:432/" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-imagem"/></svg><span><b>Imagens do exame</b>Tomografia, ultrassom, radiografia e eco</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-fora"/></svg><span class="sr"> (abre em outra aba)</span></a></li>
-   <li><a href="https://exame-medico.samcordis.com.br:11000/ris/laudo/user/login" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="l"><use href="#l-doc"/></svg><span><b>Laudo</b>O relatório do exame de imagem, assinado pelo médico</span><svg aria-hidden="true" focusable="false" class="i"><use href="#l-fora"/></svg><span class="sr"> (abre em outra aba)</span></a></li>
-  </ul>
  </div>
 </section>
 
@@ -476,35 +467,35 @@
  <div class="w">
   <div class="sec-cab">
    <h2>Duas unidades na mesma rua</h2>
-   <p class="intro">A emergência fica no hospital, no número 391. Consultas e exames marcados são no centro médico, no 346.</p>
+   <p class="intro">Emergência e internação no hospital, número 391. Consultas e exames marcados no centro médico, número 346.</p>
   </div>
   <div class="unis">
    <article class="uni" id="hospital-unidade">
     <div class="im"><img src="img/fachada.webp" srcset="img/fachada-800.webp 800w, img/fachada.webp 1400w" sizes="(min-width:1180px) 610px, 100vw" width="1400" height="1050" loading="lazy" alt="Entrada do Hospital Samcordis" style="object-position:center 88%"></div>
     <div class="uni-tx">
-     <p class="tag em-t"><span class="pt" aria-hidden="true"></span>Emergência 24 horas</p>
+     <div class="uni-top"><p class="tag em-t"><span class="pt" aria-hidden="true"></span>Emergência 24 horas</p><p class="uni-n" aria-hidden="true">Nº 391</p></div>
      <h3>Hospital Samcordis</h3>
      <p>Emergência, internação, CTI, Unidade Coronária, centro cirúrgico, hemodinâmica e laboratório.</p>
      <dl class="uni-d">
-      <div><dt>Endereço</dt><dd>Rua Dr. Nilo Peçanha, 391, Estrela do Norte, São Gonçalo, RJ</dd></div>
+      <div><dt>Endereço</dt><dd>Rua Dr. Nilo Peçanha, <b>391</b>, Estrela do Norte, São Gonçalo, RJ</dd></div>
       <div><dt>Horário</dt><dd>24 horas, todos os dias</dd></div>
       <div><dt>Telefone</dt><dd><a href="tel:+552137158000">(21) 3715-8000</a></dd></div>
      </dl>
-     <div class="acts"><a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota</a></div>
+     <div class="acts"><a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota até o hospital</a></div>
     </div>
    </article>
    <article class="uni" id="centro-medico">
     <div class="im"><img src="img/centro-medico.webp" width="1078" height="742" loading="lazy" alt="Fachada do Centro Médico Samcordis, prédio branco com a faixa azul Centro Médico" style="object-position:center 70%"></div>
     <div class="uni-tx">
-     <p class="tag cm-t">Consultas e exames</p>
+     <div class="uni-top"><p class="tag cm-t">Consultas e exames</p><p class="uni-n" aria-hidden="true">Nº 346</p></div>
      <h3>Centro Médico Samcordis</h3>
-     <p>Consultas com especialistas, exames do coração e exames de imagem.</p>
+     <p>Consultas com especialistas, exames do coração e exames de imagem. Não tem emergência.</p>
      <dl class="uni-d">
-      <div><dt>Endereço</dt><dd>Rua Dr. Nilo Peçanha, 346, Centro, São Gonçalo, RJ</dd></div>
+      <div><dt>Endereço</dt><dd>Rua Dr. Nilo Peçanha, <b>346</b>, Centro, São Gonçalo, RJ</dd></div>
       <div><dt>Horário</dt><dd>Segunda a quinta, 7h às 18h · sexta, 7h às 17h <span class="agora uni-ag" id="agora-cm" data-horario="cm" hidden></span></dd></div>
       <div><dt>Telefone</dt><dd><a href="tel:+552137158008">(21) 3715-8008</a></dd></div>
      </dl>
-     <div class="acts"><a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+346+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota</a></div>
+     <div class="acts"><a class="btn sec" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Doutor+Nilo+Pe%C3%A7anha+346+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Traçar rota até o centro médico</a></div>
     </div>
    </article>
   </div>
@@ -518,6 +509,19 @@
    <a class="ir" href="dicas.html">Todos os textos<svg aria-hidden="true" focusable="false" class="i"><use href="#l-seta"/></svg></a>
   </div>
   <div class="dicas-tx"><a href="dicas-dor-no-peito.html"><span class="cat">Coração</span><h3>Dor no peito: quando pode ser infarto e o que fazer</h3><p>Os sinais do infarto, o que fazer nos primeiros minutos e por que não esperar passar.</p><span class="ler">3 min de leitura</span></a><a href="dicas-pressao-alta.html"><span class="cat">Coração</span><h3>Pressão alta: quais valores preocupam e quando ir à emergência</h3><p>A classificação da diretriz brasileira de 2025, como medir em casa e quando é urgência.</p><span class="ler">4 min de leitura</span></a><a href="dicas-cateterismo.html"><span class="cat">Exames</span><h3>Cateterismo cardíaco: como é feito, preparo e recuperação</h3><p>O que acontece no exame, como se preparar e os cuidados em casa depois.</p><span class="ler">4 min de leitura</span></a></div>
+ </div>
+</section>
+
+<section class="contato" aria-labelledby="contato-t">
+ <div class="w contato-g">
+  <div>
+   <h2 id="contato-t">Precisa de ajuda para encontrar o atendimento certo?</h2>
+   <p>A equipe de marcação orienta sobre consultas, exames, convênios e unidades. Segunda a sexta, das 7h às 20h, e sábado, das 7h às 13h.</p>
+  </div>
+  <div class="contato-acts">
+   <a class="btn inv" href="https://wa.me/5521967611379?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20para%20encontrar%20o%20atendimento%20certo."><svg aria-hidden="true" focusable="false" class="i"><use href="#i-wa"/></svg>Falar com a equipe</a>
+   <p>Sem WhatsApp? Ligue <a href="tel:+552137158008">(21) 3715-8008</a>.<br>Em emergência, ligue <a href="tel:+552137158000">(21) 3715-8000</a> ou <a href="tel:192">192</a>.</p>
+  </div>
  </div>
 </section>
 </main>
@@ -548,6 +552,6 @@
  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua+Doutor+Nilo+Pe%C3%A7anha+391+S%C3%A3o+Gon%C3%A7alo+RJ"><svg aria-hidden="true" focusable="false" class="i"><use href="#i-rota"/></svg>Rota</a>
 </nav>
 
-<script src="js/site.js?v=0c91b4a7" defer></script>
+<script src="js/site.js?v=3c651b15" defer></script>
 </body>
 </html>
